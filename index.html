@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NusantaraNews – Portal berita terkini seputar teknologi, politik, olahraga, dan gaya hidup Indonesia." />
+  <title>NusantaraNews – Berita Terkini Indonesia</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">Nusantara<span>News</span></a>
+
+      <!-- Hamburger (mobile) -->
+      <div class="nav-toggle" id="navToggle" aria-label="Buka menu" role="button">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="detail.html">Detail Berita</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== BREAKING NEWS TICKER ===== -->
+  <div class="ticker" aria-label="Breaking news">
+    <div class="ticker-inner">
+      <span class="ticker-label">Breaking</span>
+      <div class="ticker-track" id="tickerTrack">
+        <span>Pemerintah Umumkan Kebijakan Energi Baru Menuju Net Zero 2060</span>
+        <span>Timnas Indonesia Lolos ke Final Piala AFF 2026</span>
+        <span>Startup Teknologi RI Raih Investasi Rp 2,3 Triliun dari Silicon Valley</span>
+        <span>Harga BBM Subsidi Tetap Stabil Hingga Akhir Tahun</span>
+        <span>Indonesia Tuan Rumah KTT ASEAN Digital Economy 2026</span>
+        <!-- Duplikat untuk efek loop mulus -->
+        <span>Pemerintah Umumkan Kebijakan Energi Baru Menuju Net Zero 2060</span>
+        <span>Timnas Indonesia Lolos ke Final Piala AFF 2026</span>
+        <span>Startup Teknologi RI Raih Investasi Rp 2,3 Triliun dari Silicon Valley</span>
+        <span>Harga BBM Subsidi Tetap Stabil Hingga Akhir Tahun</span>
+        <span>Indonesia Tuan Rumah KTT ASEAN Digital Economy 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">📰 Portal Berita #1 Indonesia</span>
+      <h1>Informasi Terpercaya,<br>Selalu Terkini</h1>
+      <p>Ikuti perkembangan berita terbaru seputar teknologi, politik, olahraga, dan gaya hidup langsung dari redaksi NusantaraNews.</p>
+    </div>
+  </section>
+
+  <!-- ===== BERITA UTAMA ===== -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Berita Utama</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="news-grid">
+
+        <!-- BERITA 1 – FEATURED (card pertama akan full-width via CSS) -->
+        <article class="card animate animate-d1">
+          <div class="card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+              alt="Teknologi AI di Indonesia"
+              class="card-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <span class="card-category">Teknologi</span>
+            <h2 class="card-title">Indonesia Luncurkan Ekosistem AI Nasional, Targetkan 1 Juta Developer pada 2027</h2>
+            <div class="card-meta">
+              <span>👤 Redaksi NusantaraNews</span>
+              <span>📅 9 Mei 2026</span>
+              <span>⏱ 5 menit baca</span>
+            </div>
+            <p class="card-excerpt">
+              Kementerian Komunikasi dan Digital resmi meluncurkan program Indonesia AI Hub yang bertujuan mencetak satu juta developer kecerdasan buatan dalam tiga tahun ke depan. Program ini melibatkan lebih dari 200 universitas dan 500 perusahaan teknologi nasional.
+            </p>
+            <a href="detail.html" class="btn btn-primary">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+        <!-- BERITA 2 -->
+        <article class="card animate animate-d2">
+          <div class="card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&q=80"
+              alt="Sepak bola Indonesia"
+              class="card-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <span class="card-category">Olahraga</span>
+            <h2 class="card-title">Timnas Garuda Kalahkan Thailand 3-1 di Semifinal Piala AFF 2026</h2>
+            <div class="card-meta">
+              <span>👤 Budi Santoso</span>
+              <span>📅 8 Mei 2026</span>
+              <span>⏱ 3 menit baca</span>
+            </div>
+            <p class="card-excerpt">
+              Timnas Indonesia tampil gemilang mengalahkan Thailand dengan skor telak 3-1 di Stadion Gelora Bung Karno. Gol-gol dicetak oleh Egy Maulana (2) dan Witan Sulaeman di babak kedua.
+            </p>
+            <a href="detail.html" class="btn btn-outline">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+        <!-- BERITA 3 -->
+        <article class="card animate animate-d3">
+          <div class="card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=600&q=80"
+              alt="Ekonomi digital"
+              class="card-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <span class="card-category">Ekonomi</span>
+            <h2 class="card-title">Rupiah Menguat ke Level Rp 15.400, Ekonomi Digital Jadi Pendorong Utama</h2>
+            <div class="card-meta">
+              <span>👤 Sari Dewi</span>
+              <span>📅 7 Mei 2026</span>
+              <span>⏱ 4 menit baca</span>
+            </div>
+            <p class="card-excerpt">
+              Nilai tukar rupiah menguat signifikan terhadap dolar AS, didorong oleh arus masuk investasi asing di sektor ekonomi digital yang terus tumbuh rata-rata 22% per tahun sejak 2024.
+            </p>
+            <a href="detail.html" class="btn btn-outline">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+        <!-- BERITA 4 -->
+        <article class="card animate animate-d1">
+          <div class="card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=600&q=80"
+              alt="Lingkungan hidup"
+              class="card-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <span class="card-category">Lingkungan</span>
+            <h2 class="card-title">Indonesia Tanam 100 Juta Pohon dalam Program Restorasi Hutan Nasional 2026</h2>
+            <div class="card-meta">
+              <span>👤 Ahmad Fauzi</span>
+              <span>📅 6 Mei 2026</span>
+              <span>⏱ 3 menit baca</span>
+            </div>
+            <p class="card-excerpt">
+              Program restorasi hutan terbesar dalam sejarah Indonesia dimulai hari ini. Ditargetkan menanam 100 juta pohon di 34 provinsi untuk memulihkan ekosistem dan menekan emisi karbon.
+            </p>
+            <a href="detail.html" class="btn btn-outline">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+        <!-- BERITA 5 -->
+        <article class="card animate animate-d2">
+          <div class="card-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80"
+              alt="Pendidikan Indonesia"
+              class="card-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <span class="card-category">Pendidikan</span>
+            <h2 class="card-title">Kurikulum Merdeka Berhasil Tingkatkan Angka Kelulusan Nasional 14%</h2>
+            <div class="card-meta">
+              <span>👤 Rina Hastuti</span>
+              <span>📅 5 Mei 2026</span>
+              <span>⏱ 4 menit baca</span>
+            </div>
+            <p class="card-excerpt">
+              Data Kemdikbud menunjukkan implementasi Kurikulum Merdeka selama tiga tahun berhasil meningkatkan angka kelulusan nasional sebesar 14% dan meningkatkan minat belajar siswa secara signifikan.
+            </p>
+            <a href="detail.html" class="btn btn-outline">Baca Selengkapnya →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:.5rem">Nusantara<span style="color:#e63946">News</span></div>
+        <p>Portal berita terpercaya yang menyajikan informasi terkini, akurat, dan berimbang untuk masyarakat Indonesia.</p>
+      </div>
+      <!-- Navigasi -->
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="detail.html">Detail Berita</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <!-- Kategori -->
+      <div class="footer-col">
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="#">Teknologi</a></li>
+          <li><a href="#">Olahraga</a></li>
+          <li><a href="#">Ekonomi</a></li>
+          <li><a href="#">Lingkungan</a></li>
+          <li><a href="#">Pendidikan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NusantaraNews. Hak cipta dilindungi.</span>
+      <span>Dibuat dengan ❤️ untuk tugas <a href="about.html">Web Development</a></span>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    // Toggle navigasi mobile
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+
+    // Tutup menu saat link diklik
+    links.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => links.classList.remove('open'))
+    );
+
+    // Intersection Observer untuk animasi kartu masuk viewport
+    const cards = document.querySelectorAll('.card');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.animationPlayState = 'running';
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    cards.forEach(c => {
+      c.style.animationPlayState = 'paused';
+      obs.observe(c);
+    });
+  </script>
+
+</body>
+</html>
